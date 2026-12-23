@@ -281,10 +281,8 @@ section.offer{padding-block:clamp(48px,7vw,88px)}
 .facts li{font-family:var(--display);font-weight:600;font-size:.78rem;letter-spacing:.04em;padding:7px 12px;border-radius:4px;background:var(--c-wash,var(--coral-wash));color:var(--c-ink,var(--coral-ink))}
 .stats{list-style:none;margin:clamp(36px,5vw,56px) 0 0;padding:clamp(20px,3vw,28px) 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,3vw,40px);border-top:1px solid var(--sage)}
 .stats li{display:grid;gap:10px;align-content:start;min-width:0}
-.stat-n{font-family:var(--display);font-weight:800;font-size:clamp(2.8rem,6vw,4.6rem);line-height:.9;color:var(--coral);letter-spacing:-.04em}
-.stats li:nth-child(2) .stat-n{color:var(--moss)}
-.stats li:nth-child(3) .stat-n{color:var(--clay)}
-.stats li:nth-child(4) .stat-n{color:var(--apricot)}
+.stat-n{font-family:var(--display);font-weight:800;font-size:clamp(2.8rem,6vw,4.6rem);line-height:.9;color:var(--moss);letter-spacing:-.04em}
+
 .stat-t{display:grid;font-size:.92rem;color:var(--ink-soft);line-height:1.35}
 .stat-t b{font-family:var(--display);font-weight:700;color:var(--ink);font-size:1rem}
 /* Line-up: a festival poster taped to the page */
