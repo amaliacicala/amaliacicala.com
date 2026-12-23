@@ -142,10 +142,14 @@ const groups: Group[] = [
 ];
 
 // Poster tiers. Add a logo path (a transparent PNG or SVG in public/img/band-logos/) to show the band's logo instead of its name.
-type Act = { name: string; logo?: string; w?: number };
+type Act = { name: string; logo?: string; ratio?: number; scale?: number };
 const bill: Act[][] = [
-  [{ name: 'Benthos' }, { name: 'Haken' }, { name: 'Unprocessed' }],
-  [{ name: 'Einar Solberg' }, { name: 'Earthside' }, { name: 'Caligula\'s Horse' }],
+  [
+    { name: 'Benthos', logo: '/img/band-logos/benthos.png', ratio: 3.47 },
+    { name: 'Haken', logo: '/img/band-logos/haken.png', ratio: 5.29, scale: 0.78 },
+    { name: 'Unprocessed' }
+  ],
+  [{ name: 'Einar Solberg', logo: '/img/band-logos/einar-solberg.png', ratio: 2.87, scale: 1.6 }, { name: 'Earthside' }, { name: 'Caligula\'s Horse' }],
   [{ name: 'Textures' }, { name: 'Voyager' }, { name: 'Leprous' }]
 ];
 const freelance: Act[] = [{ name: 'Margin Code' }, { name: 'Omens Before Hysteria' }, { name: 'Furor Gallico' }];
@@ -191,14 +195,14 @@ const freelance: Act[] = [{ name: 'Margin Code' }, { name: 'Omens Before Hysteri
           <p class="poster-sub">Management · Marketing · Touring</p>
           <ul v-for="(tier, t) in bill" :key="t" :class="['bill', `tier-${t + 1}`]">
             <li v-for="a in tier" :key="a.name">
-              <span v-if="a.logo" class="logo" role="img" :aria-label="a.name" :style="{ '--logo': `url(${a.logo})`, width: (a.w || 160) + 'px' }"></span>
+              <span v-if="a.logo" class="logo" role="img" :aria-label="a.name" :style="{ '--logo': `url(${a.logo})`, '--s': a.scale || 1, aspectRatio: a.ratio }"></span>
               <template v-else>{{ a.name }}</template>
             </li>
           </ul>
           <p class="poster-sub poster-fl">Freelance campaigns</p>
           <ul class="bill tier-fl">
             <li v-for="a in freelance" :key="a.name">
-              <span v-if="a.logo" class="logo" role="img" :aria-label="a.name" :style="{ '--logo': `url(${a.logo})`, width: (a.w || 110) + 'px' }"></span>
+              <span v-if="a.logo" class="logo" role="img" :aria-label="a.name" :style="{ '--logo': `url(${a.logo})`, '--s': a.scale || 1, aspectRatio: a.ratio }"></span>
               <template v-else>{{ a.name }}</template>
             </li>
           </ul>
