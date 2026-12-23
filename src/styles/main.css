@@ -411,7 +411,7 @@ nav.top ul a.current{color:var(--ink);text-decoration:underline;text-decoration-
 .based{margin-top:22px;font-family:var(--display);font-weight:600;font-size:.9rem;color:var(--ink-soft)}
 .photos-head{padding-block:clamp(48px,8vw,96px) clamp(28px,4vw,44px)}
 .photos-head .sec-head{margin-bottom:0}
-.page-h{font-size:clamp(1.9rem,5.4vw,4.2rem);font-weight:800;letter-spacing:-.03em;line-height:.95}
+.page-h{font-size:clamp(1.9rem,5.4vw,4.2rem);font-weight:700;letter-spacing:-.03em;line-height:.95}
 .photos-cta{margin-top:24px}
 .photos-hero{margin:clamp(32px,5vw,56px) 0 0}
 .photos-hero img{width:100%;height:auto;display:block;border-radius:6px}
