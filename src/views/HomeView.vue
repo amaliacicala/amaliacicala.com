@@ -152,9 +152,9 @@ async function copyMail() {
       </div>
       <ol class="snapshot">
         <li><span class="when-sm">2015</span><h3>First gigs</h3><p>Volunteering on merch and street teams</p></li>
-        <li><span class="when-sm">2018 – 2021</span><h3>BA (Hons) Commercial Music</h3><p>University of the West of Scotland · First Class Honours</p></li>
-        <li><span class="when-sm">2022</span><h3>Artist Manager</h3><p>Independent · Milan, managing Benthos</p></li>
-        <li><span class="when-sm">2024</span><h3>Event Production Programme</h3><p>Legend Club, Milan · 1 of 15 selected</p></li>
+        <li><span class="when-sm">2018 – 2021</span><h3>BA (Hons) Commercial Music</h3><p>University of the West of Scotland, First Class Honours</p></li>
+        <li><span class="when-sm">2022</span><h3>Artist Manager</h3><p>Independent in Milan, managing Benthos</p></li>
+        <li><span class="when-sm">2024</span><h3>Event Production Programme</h3><p>Legend Club, Milan, one of 15 selected</p></li>
         <li><span class="when-sm">2025 – now</span><h3>Artist Manager</h3><p>Byrne &amp; Sprich Management</p></li>
       </ol>
       <div class="btns services-cta">
@@ -258,9 +258,9 @@ async function copyMail() {
           <p>The latest of many digital marketing campaigns for independent bands.</p>
         </div>
         <ul class="fl-list">
-          <li><span class="fl-name">Margin Code</span><span class="fl-genre">Progressive metal · Milan</span><span class="fl-tags"><span class="pill">Album release</span><span class="pill">Full digital setup</span><span class="pill">Meta ads</span><span class="pill">YouTube ads</span></span></li>
-          <li><span class="fl-name">Omens Before Hysteria</span><span class="fl-genre">Deathcore · Milan</span><span class="fl-tags"><span class="pill">Meta ads</span></span></li>
-          <li><span class="fl-name">Furor Gallico</span><span class="fl-genre">Folk metal · Milan</span><span class="fl-tags"><span class="pill">Meta ads</span></span></li>
+          <li><span class="fl-name">Margin Code</span><span class="fl-genre">Progressive metal from Milan</span><span class="fl-tags"><span class="pill">Album release</span><span class="pill">Full digital setup</span><span class="pill">Meta ads</span><span class="pill">YouTube ads</span></span></li>
+          <li><span class="fl-name">Omens Before Hysteria</span><span class="fl-genre">Deathcore from Milan</span><span class="fl-tags"><span class="pill">Meta ads</span></span></li>
+          <li><span class="fl-name">Furor Gallico</span><span class="fl-genre">Folk metal from Milan</span><span class="fl-tags"><span class="pill">Meta ads</span></span></li>
         </ul>
       </div>
     </div>
@@ -300,7 +300,7 @@ async function copyMail() {
       <div class="contact-grid">
         <div>
           <h2 id="contact-h" class="contact-h">Working on a release or a tour? <em>Let's talk.</em></h2>
-          <p class="based">Based in Milan, Italy · Available worldwide</p>
+          <p class="based">Based in Milan, available worldwide</p>
           <p class="contact-svc">I offer 1:1 consultations, Meta and YouTube ad campaigns, press releases, EPKs and websites. <RouterLink to="/services">See all services →</RouterLink></p>
           <div class="mail">
             <a ref="addr" class="addr" href="mailto:info@amaliacicala.com">info@amaliacicala.com</a>
