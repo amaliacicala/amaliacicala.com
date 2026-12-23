@@ -153,7 +153,7 @@ async function copyMail() {
       <ol class="snapshot">
         <li><span class="when-sm">2015</span><h3>First gigs</h3><p>Volunteering on merch and street teams</p></li>
         <li><span class="when-sm">2018 – 2021</span><h3>BA (Hons) Commercial Music</h3><p>University of the West of Scotland<span class="star" aria-hidden="true">✹</span>First Class Honours</p></li>
-        <li><span class="when-sm">2022</span><h3>Artist Manager</h3><p>Independent<span class="star" aria-hidden="true">✹</span>Milan, managing Benthos</p></li>
+        <li><span class="when-sm">2022</span><h3>Artist Manager</h3><p>Independent<span class="star" aria-hidden="true">✹</span>Managing Benthos</p></li>
         <li><span class="when-sm">2024</span><h3>Event Production Programme</h3><p>Legend Club, Milan<span class="star" aria-hidden="true">✹</span>1 of 15 selected</p></li>
         <li><span class="when-sm">2025 – now</span><h3>Artist Manager</h3><p>Byrne &amp; Sprich Management</p></li>
       </ol>
