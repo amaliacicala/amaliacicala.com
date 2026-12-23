@@ -164,7 +164,7 @@ const freelance: Act[] = [{ name: 'Margin Code' }, { name: 'Omens Before Hysteri
           <h1 id="services-h" class="page-h">Work with me</h1>
           <p class="intro">
             Consulting, digital marketing and press materials for bands and artists, especially in metal and heavy music.
-            Independent or signed, starting out or touring. Based in Milan, working remotely worldwide, in English and Italian.
+            Independent or signed, starting out or touring.
           </p>
         </div>
       </div>
