@@ -263,9 +263,9 @@ section.lineup-block{padding-block:clamp(48px,7vw,88px);border-block:1px solid v
 .bill li{font-family:var(--display);font-weight:800;letter-spacing:-.025em;line-height:1.15}
 .bill .logo{background:currentColor;display:inline-block;vertical-align:middle;width:auto;max-width:none}
 .tier-1{gap:6px clamp(18px,4vw,34px)}
-.tier-1{color:#FFFDFC}
-.tier-2{color:#F59A76}
-.tier-3{color:#BCC9A6}
+/* Logos alternate white and sage across the whole bill */
+.tier-1 li,.tier-2 li,.tier-3 li{color:#BCC9A6}
+.tier-1 li:nth-child(odd),.tier-2 li:nth-child(even),.tier-3 li:nth-child(odd){color:#FFFDFC}
 .tier-fl{color:#D9D3CC}
 .tier-1 li{font-size:clamp(1.3rem,5.6vw,2.4rem);text-transform:uppercase}
 .tier-1 .logo{height:calc(clamp(30px,7vw,50px) * var(--s,1))}
