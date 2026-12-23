@@ -88,6 +88,8 @@ nav.top ul a:hover{color:var(--ink)}
 .roles span:nth-child(4){background:var(--sage-wash);color:var(--sage-ink)}
 .proof{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 18px;font-family:var(--display);font-weight:600;font-size:.92rem;color:var(--ink);line-height:1.5}
 .proof li{white-space:nowrap}
+.proof li:last-child{white-space:normal}
+.proof li{padding-left:1.35em;text-indent:-1.35em}
 .proof li::before{content:"✹";color:var(--coral);margin-right:.5em;font-family:"Segoe UI Symbol","Apple Symbols","Noto Sans Symbols 2","DejaVu Sans",sans-serif}
 @media (max-width:420px){.proof li{white-space:normal}}
 .now{font-size:.95rem;color:var(--ink-soft);max-width:46ch}

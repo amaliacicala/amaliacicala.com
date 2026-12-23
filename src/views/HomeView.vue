@@ -65,7 +65,7 @@ async function copyMail() {
           <p class="hero-lede">I manage and market progressive and heavy bands, from long-term strategy and release plans to label relations and touring.</p>
           <div class="roles" aria-label="Disciplines"><span>Artist Management</span><span>Music Marketing</span><span>Touring</span><span>Photography</span></div>
           <p class="now">Based in <b>Milan</b>, working worldwide. Currently <b>Artist Manager at Byrne &amp; Sprich Management</b>, with artists from Italy, the UK, the USA, Norway, Australia, the Netherlands and Germany.</p>
-          <ul class="proof"><li>Ten years around bands</li><li>Nine artists from seven countries</li><li>Booked Benthos' UK debut tour</li></ul>
+          <ul class="proof"><li>Ten years around bands</li><li>Nine artists from seven countries</li><li>Booked Benthos' whole summer 2026: festivals, support slots, headline shows and their UK debut</li></ul>
           <div class="btns">
             <a class="btn solid" href="#roster">See who I work with</a>
             <a class="btn" href="#contact">Get in touch</a>
