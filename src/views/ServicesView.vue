@@ -141,8 +141,14 @@ const groups: Group[] = [
   }
 ];
 
-const roster = ['Benthos', 'Haken', 'Earthside', 'Einar Solberg', 'Caligula\'s Horse', 'Textures', 'Voyager', 'Unprocessed', 'Leprous'];
-const alsoWith = ['Margin Code', 'Omens Before Hysteria', 'Furor Gallico'];
+// Poster tiers. Add a logo path (a transparent PNG or SVG in public/img/band-logos/) to show the band's logo instead of its name.
+type Act = { name: string; logo?: string; w?: number };
+const bill: Act[][] = [
+  [{ name: 'Benthos' }, { name: 'Haken' }, { name: 'Unprocessed' }],
+  [{ name: 'Einar Solberg' }, { name: 'Earthside' }, { name: 'Caligula\'s Horse' }],
+  [{ name: 'Textures' }, { name: 'Voyager' }, { name: 'Leprous' }]
+];
+const freelance: Act[] = [{ name: 'Margin Code' }, { name: 'Omens Before Hysteria' }, { name: 'Furor Gallico' }];
 </script>
 
 <template>
@@ -176,14 +182,29 @@ const alsoWith = ['Margin Code', 'Omens Before Hysteria', 'Furor Gallico'];
 
   <section class="block lineup-block" aria-labelledby="lineup-h">
     <div class="wrap">
-      <p id="lineup-h" class="lineup-label">On the bill: the artists I work with</p>
-      <ul class="lineup">
-        <li v-for="a in roster" :key="a">{{ a }}</li>
-      </ul>
-      <p class="lineup-label lineup-sub">With recent freelance campaigns for</p>
-      <ul class="lineup lineup-small">
-        <li v-for="a in alsoWith" :key="a">{{ a }}</li>
-      </ul>
+      <p id="lineup-h" class="lineup-label">The artists I work with, and some I've worked with</p>
+      <div class="poster-wall">
+        <div class="poster">
+          <span class="tape l" aria-hidden="true"></span><span class="tape r" aria-hidden="true"></span>
+          <div class="poster-top"><span>Amalia Cicala</span><span>Milan · Worldwide</span></div>
+          <p class="poster-title" aria-hidden="true">The line-up</p>
+          <p class="poster-sub">Management · Marketing · Touring</p>
+          <ul v-for="(tier, t) in bill" :key="t" :class="['bill', `tier-${t + 1}`]">
+            <li v-for="a in tier" :key="a.name">
+              <span v-if="a.logo" class="logo" role="img" :aria-label="a.name" :style="{ '--logo': `url(${a.logo})`, width: (a.w || 160) + 'px' }"></span>
+              <template v-else>{{ a.name }}</template>
+            </li>
+          </ul>
+          <p class="poster-sub poster-fl">Freelance campaigns</p>
+          <ul class="bill tier-fl">
+            <li v-for="a in freelance" :key="a.name">
+              <span v-if="a.logo" class="logo" role="img" :aria-label="a.name" :style="{ '--logo': `url(${a.logo})`, width: (a.w || 110) + 'px' }"></span>
+              <template v-else>{{ a.name }}</template>
+            </li>
+          </ul>
+          <div class="poster-foot"><span>2015 – now</span><span>Prog · Metal · Heavy</span></div>
+        </div>
+      </div>
     </div>
   </section>
 

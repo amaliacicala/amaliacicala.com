@@ -251,16 +251,31 @@ section.offer{padding-block:clamp(48px,7vw,88px)}
 .stat-n{font-family:var(--display);font-weight:800;font-size:clamp(2.8rem,6vw,4.6rem);line-height:.9;color:var(--coral);letter-spacing:-.04em}
 .stat-t{display:grid;font-size:.92rem;color:var(--ink-soft);line-height:1.35}
 .stat-t b{font-family:var(--display);font-weight:700;color:var(--ink);font-size:1rem}
-/* Line-up: names set like a festival poster bill */
-section.lineup-block{padding-block:clamp(40px,6vw,72px);border-block:1px solid var(--line);text-align:center}
-.lineup-label{font-size:.9rem;color:var(--ink-soft);margin-bottom:16px}
-.lineup-sub{margin:28px 0 10px}
-.lineup{list-style:none;margin:0 auto;padding:0;max-width:1000px;display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:2px .5em}
-.lineup li{font-family:var(--display);font-weight:800;font-size:clamp(1.5rem,3.6vw,2.6rem);letter-spacing:-.025em;line-height:1.15;color:var(--ink);transition:color .2s}
-.lineup li:hover{color:var(--ink-soft)}
-.lineup li:nth-child(even){color:var(--coral)}
-.lineup-small li{font-size:clamp(1.05rem,2vw,1.4rem);font-weight:700;color:var(--ink-soft)}
-.lineup-small li:nth-child(even){color:var(--sage-ink)}
+/* Line-up: a festival poster taped to the page */
+section.lineup-block{padding-block:clamp(48px,7vw,88px);border-block:1px solid var(--line);text-align:center}
+.lineup-label{font-size:.95rem;color:var(--ink-soft);margin-bottom:22px}
+.poster-wall{display:grid;place-items:center;padding:14px 0}
+.poster{position:relative;width:min(580px,100%);padding:clamp(22px,4vw,34px) clamp(16px,4vw,30px) 22px;background-color:var(--coral);background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);background-size:5px 5px;color:#1D1C1A;transform:rotate(-1.4deg);box-shadow:0 18px 40px -18px rgba(60,30,10,.4);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.poster:hover{transform:rotate(0deg) scale(1.01)}
+.tape{position:absolute;top:-12px;width:clamp(60px,14vw,86px);height:24px;background:rgba(238,241,231,.85);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.tape.l{left:22px;transform:rotate(-8deg)}.tape.r{right:22px;transform:rotate(7deg)}
+.poster-top,.poster-foot{display:flex;justify-content:space-between;gap:10px;font:700 clamp(.56rem,1.6vw,.68rem)/1.3 var(--display);letter-spacing:.2em;text-transform:uppercase}
+.poster-top{border-bottom:2px solid #1D1C1A;padding-bottom:10px}
+.poster-foot{border-top:2px solid #1D1C1A;padding-top:10px;margin-top:18px}
+.poster-title{font:800 clamp(2.1rem,8vw,3.6rem)/.9 var(--display);letter-spacing:-.04em;color:#FFFDFC;margin:18px 0 6px}
+.poster-sub{font:700 clamp(.6rem,1.8vw,.76rem)/1.3 var(--display);letter-spacing:.16em;text-transform:uppercase;margin:0 0 16px}
+.poster-fl{margin:16px 0 6px}
+.bill{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px clamp(12px,2.6vw,22px)}
+.bill li{font-family:var(--display);font-weight:800;letter-spacing:-.025em;line-height:1.15}
+.bill .logo{background:#1D1C1A;display:inline-block;vertical-align:middle}
+.tier-1 li{font-size:clamp(1.5rem,5vw,2.4rem);text-transform:uppercase}
+.tier-1 .logo{height:clamp(34px,7vw,52px)}
+.tier-2 li,.tier-3 li{font-size:clamp(1.05rem,3.4vw,1.6rem)}
+.tier-2 .logo,.tier-3 .logo{height:clamp(24px,5vw,36px)}
+.bill + .bill{margin-top:10px}
+.tier-fl li{font-size:clamp(.8rem,2.4vw,1rem);font-weight:700}
+.tier-fl .logo{height:clamp(18px,3.6vw,26px)}
+@media (prefers-reduced-motion:reduce){.poster{transition:none}.poster:hover{transform:rotate(-1.4deg)}}
 .press-names{list-style:none;margin:0;padding:clamp(20px,3vw,28px) 0 0;display:flex;flex-wrap:wrap;gap:12px 28px;border-top:1px solid var(--sage)}
 .press-names li{font-family:var(--display);font-weight:800;font-size:clamp(1.2rem,2.6vw,1.8rem);letter-spacing:-.01em;color:var(--ink-soft)}
 .press-note{margin-top:28px;color:var(--ink-soft)}
