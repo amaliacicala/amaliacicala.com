@@ -148,7 +148,7 @@ const artists = ['Benthos', 'Haken', 'Earthside', 'Einar Solberg', 'Caligula\'s 
   <header class="block photos-head" aria-labelledby="services-h">
     <div class="wrap">
       <div class="sec-head">
-        <p class="label">Services</p>
+        <div class="rail" aria-hidden="true"></div>
         <div>
           <h1 id="services-h" class="page-h">Work with me</h1>
           <p class="intro">
@@ -189,7 +189,6 @@ const artists = ['Benthos', 'Haken', 'Earthside', 'Einar Solberg', 'Caligula\'s 
     <div class="wrap">
       <div class="sec-head">
         <div class="rail">
-          <p class="label">{{ g.label }}</p>
           <figure class="rail-photo"><img :src="g.photo.src" :alt="g.photo.alt" :width="g.photo.w" :height="g.photo.h" loading="lazy" /></figure>
         </div>
         <div>
@@ -244,7 +243,6 @@ const artists = ['Benthos', 'Haken', 'Earthside', 'Einar Solberg', 'Caligula\'s 
 
   <section class="contact" aria-labelledby="svc-contact-h">
     <div class="wrap">
-      <p class="label">Contact</p>
       <h2 id="svc-contact-h" class="contact-h">Questions about a service? <em>Ask me first.</em></h2>
       <p class="based">Based in Milan, Italy · Working worldwide in English and Italian</p>
       <div class="mail">
