@@ -65,6 +65,7 @@ async function copyMail() {
           <p class="hero-lede">I manage and market progressive and heavy bands, from long-term strategy and release plans to label relations and touring.</p>
           <div class="roles" aria-label="Disciplines"><span>Artist Management</span><span>Music Marketing</span><span>Touring</span><span>Photography</span></div>
           <p class="now">Based in <b>Milan</b>, working worldwide. Currently <b>Artist Manager at Byrne &amp; Sprich Management</b>, with artists from Italy, the UK, the USA, Norway, Australia, the Netherlands and Germany.</p>
+          <ul class="proof"><li>Ten years around bands</li><li>Nine artists from seven countries</li><li>Booked Benthos' UK debut tour</li></ul>
           <div class="btns">
             <a class="btn solid" href="#roster">See who I work with</a>
             <a class="btn" href="#contact">Get in touch</a>
@@ -81,14 +82,14 @@ async function copyMail() {
         <div class="rail"><figure class="rail-photo"><img src="/img/me/backstage-wide.jpg" alt="Amalia backstage with Benthos after a show" loading="lazy" width="900" height="600"></figure></div>
         <div>
           <h2 id="about-h">One person across the whole release cycle</h2>
-          <p class="intro">Management comes first: finding the opportunities, planning each release and pushing it with the label and PR. From there I cover the marketing, the tour and the merch, so everything tells the same story.</p>
+          <p class="intro">Management first, then the marketing, the tour and the merch, so everything tells the same story.</p>
         </div>
       </div>
       <div class="services">
-        <div class="svc"><h3>Artist management</h3><p>Finding opportunities, planning and managing releases, ideas and strategy for growth, and liaising with labels and PR.</p></div>
-        <div class="svc"><h3>Marketing &amp; socials</h3><p>Marketing and social plans for every release and tour, and Meta campaigns for streams, awareness, tickets and merch, in English, Italian and German.</p></div>
-        <div class="svc"><h3>Booking &amp; touring</h3><p>Booking festivals, shows and tours, then tour managing them: advancing, budgets, routing, travel, carnets and customs.</p></div>
-        <div class="svc"><h3>Content &amp; merch</h3><p>Release copy, newsletters, captions, short-form video and graphics. Merch, physical releases and stock planning.</p></div>
+        <div class="svc"><h3>Artist management</h3><p>Opportunities, release plans, growth strategy, labels and PR.</p></div>
+        <div class="svc"><h3>Marketing &amp; socials</h3><p>Campaigns, socials and Meta ads, in English, Italian and German.</p></div>
+        <div class="svc"><h3>Booking &amp; touring</h3><p>Festivals, shows and tours, then the road itself.</p></div>
+        <div class="svc"><h3>Content &amp; merch</h3><p>Copy, video, graphics, merch and physical releases.</p></div>
       </div>
     </div>
   </section>
@@ -168,7 +169,7 @@ async function copyMail() {
       <div class="sec-head">
         <div class="rail" aria-hidden="true"></div>
         <div>
-          <h2 id="work-h">Examples of my work</h2>
+          <h2 id="work-h">Case studies</h2>
           <p class="intro">Two projects chosen to show the range of the job: running a band end to end, and releasing an album without a label. Below them, a few of my most recent freelance clients.</p>
         </div>
       </div>
@@ -301,12 +302,20 @@ async function copyMail() {
         <div>
           <h2 id="contact-h" class="contact-h">Working on a release or a tour? <em>Let's talk.</em></h2>
           <p class="based">Based in Milan, Italy<span class="star" aria-hidden="true">✹</span>Available worldwide</p>
-          <p class="contact-svc">I offer 1:1 consultations, Meta and YouTube ad campaigns, press releases, EPKs and websites. <RouterLink to="/services">See all services →</RouterLink></p>
+          <p class="contact-svc">I offer 1:1 consultations, Meta and YouTube ad campaigns, press releases, EPKs and websites.</p>
           <div class="mail">
             <a ref="addr" class="addr" href="mailto:info@amaliacicala.com">info@amaliacicala.com</a>
             <button class="copy" id="copyMail" type="button" @click="copyMail">{{ copyLabel }}</button>
           </div>
+          <div class="btns">
+            <a class="btn solid" href="mailto:info@amaliacicala.com?subject=Hello%20Amalia">Write to me</a>
+            <RouterLink class="btn" to="/services">See services</RouterLink>
+          </div>
         </div>
+        <figure class="contact-photo">
+          <img src="/img/me/benthos-sony.jpg" alt="Amalia with Benthos at Sony Music" loading="lazy" width="640" height="800">
+          <figcaption>With Benthos at Sony Music</figcaption>
+        </figure>
       </div>
     </div>
   </section>
