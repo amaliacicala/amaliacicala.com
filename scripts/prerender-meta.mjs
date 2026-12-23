@@ -60,7 +60,7 @@ for (const [path, meta] of Object.entries(seo.pages)) {
   await write(path === '/' ? 'index.html' : `${path.slice(1)}/index.html`, page(path, meta, extra));
   n++;
 }
-for (const a of albums) {
+for (const a of seo.pages['/photos'] ? albums : []) {
   const where = [a.event, a.place].filter(Boolean).join(', ');
   await write(`photos/${a.slug}/index.html`, page(`/photos/${a.slug}`, {
     title: `${a.title}${where ? ` at ${where}` : ''} | Concert photography by Amalia Cicala`,

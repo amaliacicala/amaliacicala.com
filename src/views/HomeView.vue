@@ -269,7 +269,7 @@ const artists = [
           <h3 id="photo-h">Also behind the camera</h3>
           <p>Concert and music photographer based in Milan, shooting shows, festivals and press photos in Italy and on tour across Europe.</p>
         </div>
-        <RouterLink class="btn" to="/photos">View photography →</RouterLink>
+        <a class="btn" href="https://www.instagram.com/amaliacicala/" target="_blank" rel="noopener">See my photos on Instagram →</a>
       </div>
     </div>
   </section>

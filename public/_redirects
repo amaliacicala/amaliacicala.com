@@ -1,10 +1,11 @@
 # Old pages from the previous site
 /artist-management          /#roster        301
 /music-digital-marketing    /#about         301
-/photos/albums              /photos         301
 /photos/contacts            /#contact       301
-/photos/gallery/*           /photos         301
 
-# Album pages, then a real "not found" for anything else
-/photos/*   /index.html   200
+# Photography is switched off for now (temporary redirect home)
+/photos                     /               302
+/photos/*                   /               302
+
+# A real "not found" for anything else
 /*          /404.html     404

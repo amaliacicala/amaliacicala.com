@@ -25,23 +25,13 @@ const router = createRouter({
       component: () => import('../views/ServicesView.vue'),
       meta: pages['/services']
     },
-    {
-      path: '/photos',
-      name: 'Photos',
-      component: () => import('../views/photos/PhotosView.vue'),
-      meta: pages['/photos']
-    },
-    {
-      path: '/photos/:slug',
-      name: 'Album',
-      component: () => import('../views/photos/AlbumView.vue')
-    },
+    // Photography is switched off for now: its pages send visitors home.
+    // To bring it back, restore the PhotosView and AlbumView routes (see git history).
+    { path: '/photos', redirect: '/' },
+    { path: '/photos/:slug', redirect: '/' },
     // Old pages from the previous site
     { path: '/artist-management', redirect: { path: '/', hash: '#roster' } },
     { path: '/music-digital-marketing', redirect: { path: '/', hash: '#about' } },
-    { path: '/photos/albums', redirect: '/photos' },
-    { path: '/photos/contacts', redirect: { path: '/', hash: '#contact' } },
-    { path: '/photos/gallery/:id', redirect: '/photos' },
     {
       path: '/:pathMatch(.*)*',
       name: 'NotFound',

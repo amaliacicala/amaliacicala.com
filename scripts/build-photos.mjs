@@ -110,7 +110,8 @@ async function main() {
   await writeFile(MANIFEST, JSON.stringify({ albums }, null, 2) + '\n');
 
   // Sitemap, so search engines find every album page
-  const urls = ['/', '/services', '/experience', '/photos', ...albums.map((a) => `/photos/${a.slug}`)];
+  // Photography is switched off for now; add '/photos' and the album pages back when it returns
+  const urls = ['/', '/services', '/experience'];
   const sitemap =
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     urls.map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join('\n') +
