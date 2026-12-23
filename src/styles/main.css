@@ -274,6 +274,8 @@ section.lineup-block{padding-block:clamp(48px,7vw,88px);border-block:1px solid v
 .bill + .bill{margin-top:10px}
 .tier-fl{margin-top:clamp(14px,3vw,22px)!important}
 .tier-fl li{font-size:clamp(.62rem,1.8vw,.8rem);font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.tier-small{margin-top:4px!important;color:#ADA69E}
+.tier-small li{font-size:clamp(.5rem,1.4vw,.64rem);font-weight:700;text-transform:uppercase;letter-spacing:.1em}
 .tier-fl .logo{height:calc(clamp(16px,3.6vw,24px) * var(--s,1))}
 @media (prefers-reduced-motion:reduce){.poster{transition:none}.poster:hover{transform:rotate(-1.4deg)}}
 .press-names{list-style:none;margin:0;padding:clamp(20px,3vw,28px) 0 0;display:flex;flex-wrap:wrap;gap:12px 28px;border-top:1px solid var(--sage)}

@@ -153,6 +153,7 @@ const bill: Act[][] = [
   [{ name: 'Textures', logo: '/img/band-logos/textures.png', ratio: 9.59, scale: 0.6 }, { name: 'Voyager', logo: '/img/band-logos/voyager.png', ratio: 6.07, scale: 0.68 }, { name: 'Leprous', logo: '/img/band-logos/leprous.png', ratio: 2.69, scale: 1.35 }]
 ];
 const freelance: Act[] = [{ name: 'Margin Code' }, { name: 'Omens Before Hysteria' }, { name: 'Furor Gallico' }];
+const smallPrint = ['Heartache', 'Me and the Owls'];
 </script>
 
 <template>
@@ -201,6 +202,9 @@ const freelance: Act[] = [{ name: 'Margin Code' }, { name: 'Omens Before Hysteri
               <span v-if="a.logo" class="logo" role="img" :aria-label="a.name" :style="{ '--logo': `url(${a.logo})`, '--s': a.scale || 1, aspectRatio: a.ratio }"></span>
               <template v-else>{{ a.name }}</template>
             </li>
+          </ul>
+          <ul class="bill tier-small">
+            <li v-for="a in smallPrint" :key="a">{{ a }}</li>
           </ul>
         </div>
       </div>
