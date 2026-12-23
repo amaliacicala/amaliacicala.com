@@ -1,0 +1,21 @@
+{
+  "site": "https://amaliacicala.com",
+  "pages": {
+    "/": {
+      "title": "Amalia Cicala | Artist Manager & Metal Music Marketer, Milan and Worldwide",
+      "description": "Amalia Cicala, artist manager and music marketer at Byrne & Sprich Management, based in Milan and working worldwide. Management, marketing, booking and touring for progressive and heavy bands."
+    },
+    "/experience": {
+      "title": "Experience & CV | Amalia Cicala",
+      "description": "Experience, education and skills of Amalia Cicala, artist manager and music marketer at Byrne & Sprich Management (formerly BANDS Management), based in Milan: roles, volunteering, degree, courses and toolkit."
+    },
+    "/services": {
+      "title": "Services for Bands: Meta Ads, Consulting & EPKs | Amalia Cicala",
+      "description": "Consulting, coaching and audits for bands and artists, Meta and YouTube ad campaigns, press releases in Italian and English, EPKs and websites. Amalia Cicala, Milan, working worldwide."
+    },
+    "/photos": {
+      "title": "Concert Photographer in Milan | Amalia Cicala",
+      "description": "Concert and music photography by Amalia Cicala, concert photographer based in Milan, Italy, for shows, festivals and press shoots worldwide. Fotografa di concerti a Milano."
+    }
+  }
+}

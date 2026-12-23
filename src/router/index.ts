@@ -1,7 +1,8 @@
 import { createRouter, createWebHistory } from 'vue-router';
 import HomeView from '../views/HomeView.vue';
+import seo from '../content/seo.json';
 
-const SITE = 'Amalia Cicala';
+const pages = seo.pages as Record<string, { title: string; description: string }>;
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -10,41 +11,25 @@ const router = createRouter({
       path: '/',
       name: 'Home',
       component: HomeView,
-      meta: {
-        title: `${SITE} | Artist Manager & Metal Music Marketer, Milan and Worldwide`,
-        description:
-          'Amalia Cicala, artist manager and music marketer at Byrne & Sprich Management, based in Milan and working worldwide. Management, marketing, booking and touring for progressive and heavy bands.'
-      }
+      meta: pages['/']
     },
     {
       path: '/experience',
       name: 'Experience',
       component: () => import('../views/ExperienceView.vue'),
-      meta: {
-        title: `Experience & CV | ${SITE}`,
-        description:
-          'Experience, education and skills of Amalia Cicala, artist manager and music marketer at Byrne & Sprich Management, based in Milan: roles, volunteering, degree, courses and toolkit.'
-      }
+      meta: pages['/experience']
     },
     {
       path: '/services',
       name: 'Services',
       component: () => import('../views/ServicesView.vue'),
-      meta: {
-        title: `Services for Bands: Meta Ads, Consulting & EPKs | ${SITE}`,
-        description:
-          'Consulting, coaching and audits for bands and artists, Meta and YouTube ad campaigns, press releases in Italian and English, EPKs and websites. Amalia Cicala, Milan, working worldwide.'
-      }
+      meta: pages['/services']
     },
     {
       path: '/photos',
       name: 'Photos',
       component: () => import('../views/photos/PhotosView.vue'),
-      meta: {
-        title: `Concert Photographer in Milan | ${SITE}`,
-        description:
-          'Concert and music photography by Amalia Cicala, a concert photographer based in Milan, Italy, available for shows, festivals and press shoots worldwide.'
-      }
+      meta: pages['/photos']
     },
     {
       path: '/photos/:slug',
@@ -57,7 +42,12 @@ const router = createRouter({
     { path: '/photos/albums', redirect: '/photos' },
     { path: '/photos/contacts', redirect: { path: '/', hash: '#contact' } },
     { path: '/photos/gallery/:id', redirect: '/photos' },
-    { path: '/:pathMatch(.*)*', redirect: '/' }
+    {
+      path: '/:pathMatch(.*)*',
+      name: 'NotFound',
+      component: () => import('../views/NotFoundView.vue'),
+      meta: { title: 'Page not found | Amalia Cicala', description: 'This page does not exist.', noindex: true }
+    }
   ],
   scrollBehavior(to, from, saved) {
     const target = saved || (to.hash ? { el: to.hash, top: 72, behavior: 'smooth' as const } : { top: 0 });
@@ -67,21 +57,47 @@ const router = createRouter({
   }
 });
 
-export function setMeta(title?: string, description?: string) {
-  if (title) document.title = title;
-  if (description) {
-    let tag = document.querySelector('meta[name="description"]');
-    if (!tag) {
-      tag = document.createElement('meta');
-      tag.setAttribute('name', 'description');
-      document.head.appendChild(tag);
-    }
-    tag.setAttribute('content', description);
+function headTag(selector: string, create: () => HTMLElement) {
+  let tag = document.head.querySelector(selector) as HTMLElement | null;
+  if (!tag) {
+    tag = create();
+    document.head.appendChild(tag);
   }
+  return tag;
+}
+const metaTag = (attr: string, key: string) =>
+  headTag(`meta[${attr}="${key}"]`, () => {
+    const m = document.createElement('meta');
+    m.setAttribute(attr, key);
+    return m;
+  });
+
+/** Keep title, description, canonical and share tags in step with the page shown. */
+export function setMeta(title?: string, description?: string, noindex = false) {
+  if (title) {
+    document.title = title;
+    metaTag('property', 'og:title').setAttribute('content', title);
+  }
+  if (description) {
+    metaTag('name', 'description').setAttribute('content', description);
+    metaTag('property', 'og:description').setAttribute('content', description);
+  }
+  const path = window.location.pathname === '/' ? '/' : window.location.pathname.replace(/\/$/, '');
+  const url = seo.site + path;
+  const canonical = headTag('link[rel="canonical"]', () => {
+    const l = document.createElement('link');
+    l.setAttribute('rel', 'canonical');
+    return l;
+  });
+  canonical.setAttribute('href', url);
+  metaTag('property', 'og:url').setAttribute('content', url);
+  const robots = document.head.querySelector('meta[name="robots"]');
+  if (noindex) metaTag('name', 'robots').setAttribute('content', 'noindex');
+  else robots?.remove();
 }
 
 router.afterEach((to) => {
-  setMeta(to.meta.title as string | undefined, to.meta.description as string | undefined);
+  setMeta(to.meta.title as string | undefined, to.meta.description as string | undefined, Boolean(to.meta.noindex));
 });
 
 export default router;
