@@ -152,8 +152,8 @@ const bill: Act[][] = [
   [{ name: 'Einar Solberg', logo: '/img/band-logos/einar-solberg.png', ratio: 2.87, scale: 1.6 }, { name: 'Earthside', logo: '/img/band-logos/earthside.png', ratio: 17.5, scale: 0.62 }, { name: 'Caligula\'s Horse', logo: '/img/band-logos/caligulas-horse.png', ratio: 3.45, scale: 1.45 }],
   [{ name: 'Textures', logo: '/img/band-logos/textures.png', ratio: 9.59, scale: 0.6 }, { name: 'Voyager', logo: '/img/band-logos/voyager.png', ratio: 6.07, scale: 0.68 }, { name: 'Leprous', logo: '/img/band-logos/leprous.png', ratio: 2.69, scale: 1.35 }]
 ];
-const freelance: Act[] = [{ name: 'Margin Code' }, { name: 'Omens Before Hysteria' }, { name: 'Furor Gallico' }];
-const smallPrint = ['Heartache', 'Me and the Owls'];
+const freelance: Act[] = [{ name: 'Margin Code' }, { name: 'Furor Gallico' }, { name: 'Omens Before Hysteria' }];
+const smallPrint = ['Heartache', 'Me and the Owls', '& more'];
 </script>
 
 <template>
