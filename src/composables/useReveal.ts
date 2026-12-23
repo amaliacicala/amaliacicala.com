@@ -6,6 +6,7 @@ const SELECTOR = [
   '.sec-head',
   '.svc',
   '.photo-row figure',
+  '.lineup li',
   '.legend',
   '.roster li',
   '.case',

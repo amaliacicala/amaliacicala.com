@@ -141,7 +141,8 @@ const groups: Group[] = [
   }
 ];
 
-const artists = ['Benthos', 'Haken', 'Earthside', 'Einar Solberg', 'Caligula\'s Horse', 'Textures', 'Voyager', 'Unprocessed', 'Leprous', 'Margin Code', 'Omens Before Hysteria', 'Furor Gallico'];
+const roster = ['Benthos', 'Haken', 'Earthside', 'Einar Solberg', 'Caligula\'s Horse', 'Textures', 'Voyager', 'Unprocessed', 'Leprous'];
+const alsoWith = ['Margin Code', 'Omens Before Hysteria', 'Furor Gallico'];
 </script>
 
 <template>
@@ -173,16 +174,17 @@ const artists = ['Benthos', 'Haken', 'Earthside', 'Einar Solberg', 'Caligula\'s 
     </div>
   </header>
 
-  <section class="block marquee-block" aria-label="Artists I've worked with">
-    <p class="marquee-label wrap">Artists I've worked with</p>
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span v-for="n in 2" :key="n" class="marquee-set">
-          <span v-for="a in artists" :key="a + n">{{ a }}<i>•</i></span>
-        </span>
-      </div>
+  <section class="block lineup-block" aria-labelledby="lineup-h">
+    <div class="wrap">
+      <p id="lineup-h" class="lineup-label">On the bill: the artists I work with</p>
+      <ul class="lineup">
+        <li v-for="a in roster" :key="a">{{ a }}</li>
+      </ul>
+      <p class="lineup-label lineup-sub">With recent freelance campaigns for</p>
+      <ul class="lineup lineup-small">
+        <li v-for="a in alsoWith" :key="a">{{ a }}</li>
+      </ul>
     </div>
-    <p class="sr-only">{{ artists.join(', ') }}</p>
   </section>
 
   <section v-for="g in groups" :id="g.id" :key="g.id" class="block offer" :aria-labelledby="`${g.id}-h`">

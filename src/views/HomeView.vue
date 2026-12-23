@@ -99,7 +99,7 @@ async function copyMail() {
         <div class="rail"><figure class="rail-photo"><img src="/img/me/benthos-unprocessed-wall.jpg" alt="Amalia in front of Benthos and Unprocessed posters on a festival wall" loading="lazy" width="640" height="1138"><figcaption>Benthos and Unprocessed, side by side</figcaption></figure></div>
         <div>
           <h2 id="roster-h">Who I work with</h2>
-          <p class="intro">I'm an artist manager at <a class="agency" href="https://bands.management" target="_blank" rel="noopener"><b>Byrne &amp; Sprich Management</b></a>, working with international progressive and heavy artists. I manage Benthos on my own, and the rest of the roster together with my team, including Leprous' Patreon.</p>
+          <p class="intro">Most of my week goes to the <a class="agency" href="https://bands.management" target="_blank" rel="noopener"><b>Byrne &amp; Sprich Management</b></a> roster: international prog and heavy artists I look after with the team, from release plans and campaigns to tours, merch and Leprous' Patreon community. Benthos is the band I've managed on my own since 2022.</p>
           <div class="photo-row">
             <figure><img src="/img/me/voyager-euroblast.jpg" alt="Amalia backstage with Voyager at Euroblast" loading="lazy" width="900" height="600"><figcaption>Voyager, Euroblast</figcaption></figure>
             <figure><img src="/img/me/earthside-2.jpg" alt="Amalia backstage with Earthside" loading="lazy" width="900" height="600"><figcaption>Earthside</figcaption></figure>
@@ -132,12 +132,11 @@ async function copyMail() {
           </div>
         </li>
       </ul>
-      <div class="roster-photos-m">
-          <div class="photo-row">
-            <figure><img src="/img/me/voyager-euroblast.jpg" alt="Amalia backstage with Voyager at Euroblast" loading="lazy" width="900" height="600"><figcaption>Voyager, Euroblast</figcaption></figure>
-            <figure><img src="/img/me/earthside-2.jpg" alt="Amalia backstage with Earthside" loading="lazy" width="900" height="600"><figcaption>Earthside</figcaption></figure>
-            <figure><img src="/img/me/unprocessed-festival.jpg" alt="Amalia with Unprocessed and the team at a festival" loading="lazy" width="900" height="600"><figcaption>Unprocessed</figcaption></figure>
-          </div>
+      <div class="roster-photos-m" aria-label="Photos with the artists">
+        <figure><img src="/img/me/benthos-unprocessed-wall.jpg" alt="Amalia in front of Benthos and Unprocessed posters on a festival wall" loading="lazy" width="640" height="1138"><figcaption>Benthos and Unprocessed</figcaption></figure>
+        <figure><img src="/img/me/voyager-euroblast.jpg" alt="Amalia backstage with Voyager at Euroblast" loading="lazy" width="900" height="600"><figcaption>Voyager, Euroblast</figcaption></figure>
+        <figure><img src="/img/me/earthside-2.jpg" alt="Amalia backstage with Earthside" loading="lazy" width="900" height="600"><figcaption>Earthside</figcaption></figure>
+        <figure><img src="/img/me/unprocessed-festival.jpg" alt="Amalia with Unprocessed and the team at a festival" loading="lazy" width="900" height="600"><figcaption>Unprocessed</figcaption></figure>
       </div>
     </div>
   </section>
@@ -261,9 +260,9 @@ async function copyMail() {
           <p>The latest of many digital marketing campaigns for independent bands.</p>
         </div>
         <ul class="fl-list">
-          <li><span class="fl-name">Margin Code</span><span class="fl-genre">Progressive metal · Milan</span></li>
-          <li><span class="fl-name">Omens Before Hysteria</span><span class="fl-genre">Deathcore · Milan</span></li>
-          <li><span class="fl-name">Furor Gallico</span><span class="fl-genre">Folk metal · Milan</span></li>
+          <li><span class="fl-name">Margin Code</span><span class="fl-genre">Progressive metal · Milan</span><span class="fl-tags"><span class="pill">Album release</span><span class="pill">Full digital setup</span><span class="pill">Meta ads</span><span class="pill">YouTube ads</span></span></li>
+          <li><span class="fl-name">Omens Before Hysteria</span><span class="fl-genre">Deathcore · Milan</span><span class="fl-tags"><span class="pill">Meta ads</span></span></li>
+          <li><span class="fl-name">Furor Gallico</span><span class="fl-genre">Folk metal · Milan</span><span class="fl-tags"><span class="pill">Meta ads</span></span></li>
         </ul>
       </div>
     </div>
