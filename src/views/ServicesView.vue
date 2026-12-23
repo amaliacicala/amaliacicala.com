@@ -147,7 +147,7 @@ const bill: Act[][] = [
   [
     { name: 'Benthos', logo: '/img/band-logos/benthos.png', ratio: 3.47 },
     { name: 'Haken', logo: '/img/band-logos/haken.png', ratio: 5.29, scale: 0.78 },
-    { name: 'Unprocessed' }
+    { name: 'Unprocessed', logo: '/img/band-logos/unprocessed.png', ratio: 3.54, scale: 1.45 }
   ],
   [{ name: 'Einar Solberg', logo: '/img/band-logos/einar-solberg.png', ratio: 2.87, scale: 1.6 }, { name: 'Earthside', logo: '/img/band-logos/earthside.png', ratio: 17.5, scale: 0.62 }, { name: 'Caligula\'s Horse', logo: '/img/band-logos/caligulas-horse.png', ratio: 3.45, scale: 1.45 }],
   [{ name: 'Textures', logo: '/img/band-logos/textures.png', ratio: 9.59, scale: 0.6 }, { name: 'Voyager', logo: '/img/band-logos/voyager.png', ratio: 6.07, scale: 0.68 }, { name: 'Leprous', logo: '/img/band-logos/leprous.png', ratio: 2.69, scale: 1.35 }]
