@@ -17,7 +17,7 @@ import MailCopy from '../components/MailCopy.vue';
         <ol class="timeline" reversed>
           <li><span class="when">2025 – now</span><div>
             <h3>Artist Manager</h3>
-            <p class="org">Byrne &amp; Sprich Management<span class="star" aria-hidden="true">✹</span>Worthing, UK<span class="star" aria-hidden="true">✹</span>Full-time, hybrid</p>
+            <p class="org">Byrne &amp; Sprich Management (formerly BANDS Management)<span class="star" aria-hidden="true">✹</span>Worthing, UK<span class="star" aria-hidden="true">✹</span>Full-time, hybrid</p>
             <p class="d">Sole manager of Benthos, now as part of the agency, covering management, marketing, booking and tour management. Part of the management team for Haken, Earthside, Einar Solberg, Caligula's Horse, Textures, Voyager and Unprocessed, working on releases, campaigns, touring and merch. Runs the Leprous Patreon with the team: content plan and schedule, Q&amp;As, reworking the membership tiers, optimising the page and supporting the community.</p>
           </div></li>
           <li><span class="when">2022 – 2025</span><div>

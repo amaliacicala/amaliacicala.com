@@ -5,5 +5,6 @@
 /photos/contacts            /#contact       301
 /photos/gallery/*           /photos         301
 
-# Single-page app fallback
-/*    /index.html   200
+# Album pages, then a real "not found" for anything else
+/photos/*   /index.html   200
+/*          /404.html     404

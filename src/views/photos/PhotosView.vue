@@ -14,6 +14,9 @@ import { albums, albumLine } from '@/content/photos';
             I'm a concert and music photographer based in Milan, Italy, shooting live shows, festivals and press
             photos for bands. Available in Milan and worldwide.
           </p>
+          <p class="intro" lang="it">
+            Fotografa di concerti a Milano: live, festival e foto promozionali per band, in Italia e all'estero.
+          </p>
           <div class="btns photos-cta">
             <RouterLink class="btn solid" :to="{ path: '/', hash: '#contact' }">Book a shoot</RouterLink>
           </div>
