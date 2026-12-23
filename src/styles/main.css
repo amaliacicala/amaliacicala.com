@@ -432,7 +432,9 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
 /* Coral star used as a separator */
 .star{display:inline-block;margin-inline:.55em;color:var(--coral);font-size:.9em;line-height:1;font-family:"Segoe UI Symbol","Apple Symbols","Noto Sans Symbols 2","DejaVu Sans",sans-serif;vertical-align:.02em}
 .socials{display:flex;gap:18px;list-style:none;margin:0;padding:0}
-.socials a{font-family:var(--display);font-weight:600;font-size:.8rem;color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--coral);padding-bottom:1px}
+.socials a{display:inline-flex;align-items:center;gap:6px;font-family:var(--display);font-weight:600;font-size:.8rem;color:var(--ink);text-decoration:none}
+.socials a span{border-bottom:1.5px solid var(--coral);padding-bottom:1px}
+.socials svg{width:15px;height:15px;flex:none;color:var(--coral-ink)}
 .socials a:hover{color:var(--coral-ink)}
 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.roster .name{transition:none}}

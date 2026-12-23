@@ -1,14 +1,12 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 import { RouterLink } from 'vue-router';
+import MailCopy from '../components/MailCopy.vue';
 
 const openCases = ref([false, false]);
 const toggleCase = (i: number) => {
   openCases.value[i] = !openCases.value[i];
 };
-const addr = ref<HTMLAnchorElement | null>(null);
-const copyLabel = ref('Copy');
-const EMAIL = 'info@amaliacicala.com';
 
 const services = [
   { hash: '#consulting', title: 'Consulting & coaching', short: '1:1 sessions, Q&A, audits', icon: '<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8 14h3"/>' },
@@ -34,26 +32,6 @@ const artists = [
   { name: 'Voyager', genre: 'Progressive metal, synth-pop (Eurovision 2023)', country: 'AUS', ...team, links: [web('https://www.voyagerau.com/'), spotify('16fltNcwTM5V9rnxIlcha4')] },
   { name: 'Leprous', genre: 'Progressive metal', country: 'NOR', role: 'Patreon', roleClass: 'sage', links: [{ kind: 'patreon' as const, href: 'https://www.patreon.com/Leprous' }] }
 ];
-
-function selectAddress() {
-  if (!addr.value) return;
-  const range = document.createRange();
-  range.selectNodeContents(addr.value);
-  const sel = window.getSelection();
-  sel?.removeAllRanges();
-  sel?.addRange(range);
-  copyLabel.value = 'Selected';
-}
-
-async function copyMail() {
-  try {
-    await navigator.clipboard.writeText(EMAIL);
-    copyLabel.value = 'Copied';
-    setTimeout(() => (copyLabel.value = 'Copy'), 1600);
-  } catch {
-    selectAddress();
-  }
-}
 </script>
 
 <template>
@@ -303,10 +281,7 @@ async function copyMail() {
           <h2 id="contact-h" class="contact-h">Working on a release or a tour? <em>Let's talk.</em></h2>
           <p class="based">Based in Milan, Italy<span class="star" aria-hidden="true">✹</span>Available worldwide</p>
           <p class="contact-svc">I offer 1:1 consultations, Meta and YouTube ad campaigns, press releases, EPKs and websites.</p>
-          <div class="mail">
-            <a ref="addr" class="addr" href="mailto:info@amaliacicala.com">info@amaliacicala.com</a>
-            <button class="copy" id="copyMail" type="button" @click="copyMail">{{ copyLabel }}</button>
-          </div>
+          <MailCopy />
           <div class="btns">
             <a class="btn solid" href="mailto:info@amaliacicala.com?subject=Hello%20Amalia">Write to me</a>
             <RouterLink class="btn" to="/services">See services</RouterLink>
