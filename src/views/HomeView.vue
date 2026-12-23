@@ -259,7 +259,7 @@ async function copyMail() {
       <div class="freelance" aria-labelledby="freelance-h">
         <div class="freelance-head">
           <h3 class="sub-sm" id="freelance-h">Recent freelance clients</h3>
-          <p>The latest of many: digital marketing campaigns for independent bands from the Milan scene.</p>
+          <p>The latest of many digital marketing campaigns for independent bands.</p>
         </div>
         <ul class="fl-list">
           <li><span class="fl-name">Margin Code</span><span class="fl-genre">Progressive metal · Milan</span></li>
