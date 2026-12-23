@@ -37,5 +37,5 @@ export function formatDate(date: string) {
 }
 
 export function albumLine(a: Album) {
-  return [a.event, a.place, formatDate(a.date)].filter(Boolean).join(' · ');
+  return [a.event, a.place, formatDate(a.date)].filter(Boolean).join(', ');
 }

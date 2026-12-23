@@ -141,7 +141,19 @@ const groups: Group[] = [
   }
 ];
 
-const artists = ['Benthos', 'Haken', 'Earthside', 'Einar Solberg', 'Caligula\'s Horse', 'Textures', 'Voyager', 'Unprocessed', 'Leprous', 'Margin Code', 'Omens Before Hysteria', 'Furor Gallico'];
+// Poster tiers. Each act shows its logo (public/img/band-logos/) or, without one, its name. Freelance clients stay as text.
+type Act = { name: string; logo?: string; ratio?: number; scale?: number };
+const bill: Act[][] = [
+  [
+    { name: 'Benthos', logo: '/img/band-logos/benthos.png', ratio: 3.47 },
+    { name: 'Haken', logo: '/img/band-logos/haken.png', ratio: 5.29, scale: 0.78 },
+    { name: 'Unprocessed', logo: '/img/band-logos/unprocessed.png', ratio: 3.54, scale: 1.45 }
+  ],
+  [{ name: 'Einar Solberg', logo: '/img/band-logos/einar-solberg.png', ratio: 2.87, scale: 1.6 }, { name: 'Earthside', logo: '/img/band-logos/earthside.png', ratio: 17.5, scale: 0.62 }, { name: 'Caligula\'s Horse', logo: '/img/band-logos/caligulas-horse.png', ratio: 3.45, scale: 1.45 }],
+  [{ name: 'Textures', logo: '/img/band-logos/textures.png', ratio: 9.59, scale: 0.6 }, { name: 'Voyager', logo: '/img/band-logos/voyager.png', ratio: 6.07, scale: 0.68 }, { name: 'Leprous', logo: '/img/band-logos/leprous.png', ratio: 2.69, scale: 1.35 }]
+];
+const freelance: Act[] = [{ name: 'Margin Code' }, { name: 'Furor Gallico' }, { name: 'Omens Before Hysteria' }];
+const smallPrint = ['Heartache', 'Me and the Owls', '& more'];
 </script>
 
 <template>
@@ -153,7 +165,7 @@ const artists = ['Benthos', 'Haken', 'Earthside', 'Einar Solberg', 'Caligula\'s 
           <h1 id="services-h" class="page-h">Work with me</h1>
           <p class="intro">
             Consulting, digital marketing and press materials for bands and artists, especially in metal and heavy music.
-            Independent or signed, starting out or touring. Based in Milan, working remotely worldwide, in English and Italian.
+            Independent or signed, starting out or touring.
           </p>
         </div>
       </div>
@@ -173,16 +185,30 @@ const artists = ['Benthos', 'Haken', 'Earthside', 'Einar Solberg', 'Caligula\'s 
     </div>
   </header>
 
-  <section class="block marquee-block" aria-label="Artists I've worked with">
-    <p class="marquee-label wrap">Artists I've worked with</p>
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span v-for="n in 2" :key="n" class="marquee-set">
-          <span v-for="a in artists" :key="a + n">{{ a }}<i>•</i></span>
-        </span>
+  <section class="block lineup-block" aria-labelledby="lineup-h">
+    <div class="wrap">
+      <h2 id="lineup-h" class="lineup-h">If the bands I work and have worked with played a festival, this would be the bill</h2>
+      <div class="poster-wall">
+        <div class="poster">
+          <span class="tape l" aria-hidden="true"></span><span class="tape r" aria-hidden="true"></span>
+          <ul v-for="(tier, t) in bill" :key="t" :class="['bill', `tier-${t + 1}`]">
+            <li v-for="a in tier" :key="a.name">
+              <span v-if="a.logo" class="logo" role="img" :aria-label="a.name" :style="{ '--logo': `url(${a.logo})`, '--s': a.scale || 1, aspectRatio: a.ratio }"></span>
+              <template v-else>{{ a.name }}</template>
+            </li>
+          </ul>
+          <ul class="bill tier-fl">
+            <li v-for="a in freelance" :key="a.name">
+              <span v-if="a.logo" class="logo" role="img" :aria-label="a.name" :style="{ '--logo': `url(${a.logo})`, '--s': a.scale || 1, aspectRatio: a.ratio }"></span>
+              <template v-else>{{ a.name }}</template>
+            </li>
+          </ul>
+          <ul class="bill tier-small">
+            <li v-for="a in smallPrint" :key="a">{{ a }}</li>
+          </ul>
+        </div>
       </div>
     </div>
-    <p class="sr-only">{{ artists.join(', ') }}</p>
   </section>
 
   <section v-for="g in groups" :id="g.id" :key="g.id" class="block offer" :aria-labelledby="`${g.id}-h`">
@@ -244,7 +270,7 @@ const artists = ['Benthos', 'Haken', 'Earthside', 'Einar Solberg', 'Caligula\'s 
   <section class="contact" aria-labelledby="svc-contact-h">
     <div class="wrap">
       <h2 id="svc-contact-h" class="contact-h">Questions about a service? <em>Ask me first.</em></h2>
-      <p class="based">Based in Milan, Italy · Working worldwide in English and Italian</p>
+      <p class="based">Based in Milan<span class="star" aria-hidden="true">✹</span>Working worldwide in English and Italian</p>
       <div class="mail">
         <a ref="addr" class="addr" :href="mail('Question')">{{ EMAIL }}</a>
         <button class="copy" type="button" @click="copyMail">{{ copyLabel }}</button>

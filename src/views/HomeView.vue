@@ -26,12 +26,12 @@ const team = { role: 'Team', roleClass: 'co' };
 const artists = [
   { name: 'Benthos', genre: 'Progressive metal, mathcore', country: 'ITA', ...manager, links: [web('https://benthos-band.com/'), spotify('0A7v88d7h8uYeGaBhflb45')] },
   { name: 'Haken', genre: 'Progressive metal', country: 'UK', ...team, links: [web('https://hakenmusic.com/'), spotify('2SRIVGDkdqQnrQdaXxDkJt')] },
-  { name: 'Earthside', genre: 'Progressive metal, post-rock, cinematic rock', country: 'USA', ...team, links: [web('https://www.earthsideband.com/'), spotify('6mRDRKsNautYuxybddnvgg')] },
+  { name: 'Unprocessed', genre: 'Progressive metalcore, modern metal', country: 'GER', ...team, links: [web('https://www.unprocessed.band/'), spotify('13GH7wviJQ9gfZmr1pXHS4')] },
   { name: 'Einar Solberg', genre: 'Progressive rock, orchestral, solo artist', country: 'NOR', ...team, links: [web('https://einarsolberg.com/'), spotify('20xK8nEhn71rTjjBNoR5nv')] },
+  { name: 'Earthside', genre: 'Progressive metal, post-rock, cinematic rock', country: 'USA', ...team, links: [web('https://www.earthsideband.com/'), spotify('6mRDRKsNautYuxybddnvgg')] },
   { name: 'Caligula\'s Horse', genre: 'Progressive metal', country: 'AUS', ...team, links: [web('https://www.caligulashorse.com/'), spotify('6Zd7AjXsoLaweP9FHyudVC')] },
   { name: 'Textures', genre: 'Progressive metal', country: 'NED', ...team, links: [web('https://texturesband.com/'), spotify('6v9XKyEf4HKmUMr3D6weIO')] },
   { name: 'Voyager', genre: 'Progressive metal, synth-pop (Eurovision 2023)', country: 'AUS', ...team, links: [web('https://www.voyagerau.com/'), spotify('16fltNcwTM5V9rnxIlcha4')] },
-  { name: 'Unprocessed', genre: 'Progressive metalcore, modern metal', country: 'GER', ...team, links: [web('https://www.unprocessed.band/'), spotify('13GH7wviJQ9gfZmr1pXHS4')] },
   { name: 'Leprous', genre: 'Progressive metal', country: 'NOR', role: 'Patreon', roleClass: 'sage', links: [{ kind: 'patreon' as const, href: 'https://www.patreon.com/Leprous' }] }
 ];
 
@@ -99,7 +99,7 @@ async function copyMail() {
         <div class="rail"><figure class="rail-photo"><img src="/img/me/benthos-unprocessed-wall.jpg" alt="Amalia in front of Benthos and Unprocessed posters on a festival wall" loading="lazy" width="640" height="1138"><figcaption>Benthos and Unprocessed, side by side</figcaption></figure></div>
         <div>
           <h2 id="roster-h">Who I work with</h2>
-          <p class="intro">I'm an artist manager at <a class="agency" href="https://bands.management" target="_blank" rel="noopener"><b>Byrne &amp; Sprich Management</b></a>, working with international progressive and heavy artists. I manage Benthos on my own, and the rest of the roster together with my team, including Leprous' Patreon.</p>
+          <p class="intro">Most of my week goes to the <a class="agency" href="https://bands.management" target="_blank" rel="noopener"><b>Byrne &amp; Sprich Management</b></a> roster: international prog and heavy artists I look after with the team, from release plans and campaigns to tours, merch and Leprous' Patreon community. Benthos is the band I've managed on my own since 2022.</p>
           <div class="photo-row">
             <figure><img src="/img/me/voyager-euroblast.jpg" alt="Amalia backstage with Voyager at Euroblast" loading="lazy" width="900" height="600"><figcaption>Voyager, Euroblast</figcaption></figure>
             <figure><img src="/img/me/earthside-2.jpg" alt="Amalia backstage with Earthside" loading="lazy" width="900" height="600"><figcaption>Earthside</figcaption></figure>
@@ -112,7 +112,7 @@ async function copyMail() {
           <div class="r-top"><span class="name">{{ artist.name }}</span><span class="cc">{{ artist.country }}</span></div>
           <span class="genre">{{ artist.genre }}</span>
           <div class="r-bottom">
-            <span v-if="artist.role === 'Patreon'" class="pill sage">Patreon</span><span v-else></span>
+            <span v-if="artist.role === 'Patreon'" class="pill sage">Patreon</span><span v-else class="pill co"><span class="full">Management</span><span class="short" aria-hidden="true">Mgmt</span></span>
             <span class="links">
             <a
               v-for="link in artist.links"
@@ -132,12 +132,11 @@ async function copyMail() {
           </div>
         </li>
       </ul>
-      <div class="roster-photos-m">
-          <div class="photo-row">
-            <figure><img src="/img/me/voyager-euroblast.jpg" alt="Amalia backstage with Voyager at Euroblast" loading="lazy" width="900" height="600"><figcaption>Voyager, Euroblast</figcaption></figure>
-            <figure><img src="/img/me/earthside-2.jpg" alt="Amalia backstage with Earthside" loading="lazy" width="900" height="600"><figcaption>Earthside</figcaption></figure>
-            <figure><img src="/img/me/unprocessed-festival.jpg" alt="Amalia with Unprocessed and the team at a festival" loading="lazy" width="900" height="600"><figcaption>Unprocessed</figcaption></figure>
-          </div>
+      <div class="roster-photos-m" aria-label="Photos with the artists">
+        <figure><img src="/img/me/benthos-unprocessed-wall.jpg" alt="Amalia in front of Benthos and Unprocessed posters on a festival wall" loading="lazy" width="640" height="1138"><figcaption>Benthos and Unprocessed</figcaption></figure>
+        <figure><img src="/img/me/voyager-euroblast.jpg" alt="Amalia backstage with Voyager at Euroblast" loading="lazy" width="900" height="600"><figcaption>Voyager, Euroblast</figcaption></figure>
+        <figure><img src="/img/me/earthside-2.jpg" alt="Amalia backstage with Earthside" loading="lazy" width="900" height="600"><figcaption>Earthside</figcaption></figure>
+        <figure><img src="/img/me/unprocessed-festival.jpg" alt="Amalia with Unprocessed and the team at a festival" loading="lazy" width="900" height="600"><figcaption>Unprocessed</figcaption></figure>
       </div>
     </div>
   </section>
@@ -153,9 +152,9 @@ async function copyMail() {
       </div>
       <ol class="snapshot">
         <li><span class="when-sm">2015</span><h3>First gigs</h3><p>Volunteering on merch and street teams</p></li>
-        <li><span class="when-sm">2018 – 2021</span><h3>BA (Hons) Commercial Music</h3><p>University of the West of Scotland · First Class Honours</p></li>
-        <li><span class="when-sm">2022</span><h3>Artist Manager</h3><p>Independent · Milan, managing Benthos</p></li>
-        <li><span class="when-sm">2024</span><h3>Event Production Programme</h3><p>Legend Club, Milan · 1 of 15 selected</p></li>
+        <li><span class="when-sm">2018 – 2021</span><h3>BA (Hons) Commercial Music</h3><p>University of the West of Scotland<span class="star" aria-hidden="true">✹</span>First Class Honours</p></li>
+        <li><span class="when-sm">2022</span><h3>Artist Manager</h3><p>Independent<span class="star" aria-hidden="true">✹</span>Milan, managing Benthos</p></li>
+        <li><span class="when-sm">2024</span><h3>Event Production Programme</h3><p>Legend Club, Milan<span class="star" aria-hidden="true">✹</span>1 of 15 selected</p></li>
         <li><span class="when-sm">2025 – now</span><h3>Artist Manager</h3><p>Byrne &amp; Sprich Management</p></li>
       </ol>
       <div class="btns services-cta">
@@ -203,13 +202,11 @@ async function copyMail() {
                 <li>Plan merch stock from past sell-through by show type</li>
               </ul></div>
               <div><h4>Results</h4><ul>
-                <li><i>From Nothing</i> listed in Loudwire's 11 Best Prog Metal Albums of 2025</li>
-                <li>Metal Hammer UK print feature, with my band photo; “As A Cordyceps” shortlisted for its Best Metal Songs of 2025</li>
-                <li>Four Prog Report Awards 2025 nominations, including Breakthrough of the Year, plus Progspace Awards nominations</li>
-                <li>Kerrang! Radio play and a Guitar World Editors' Pick</li>
-                <li>Festivals including Euroblast, Midsummer Prog, RADAR and ArcTanGent</li>
-                <li>Support slots with Between The Buried And Me, Protest The Hero, Stick To Your Guns and Haken</li>
-              </ul></div>
+                  <li>Booked the band's whole summer 2026 run: their UK debut, headline shows in London, Nottingham, Bologna, Zwolle and Cologne, festivals including Midsummer Prog, RADAR, ArcTanGent and Free &amp; Easy, and support slots with Protest The Hero and Stick To Your Guns</li>
+                  <li>Support tours with Between The Buried And Me and Haken across Germany, Austria, Switzerland, France and Italy</li>
+                  <li><i>From Nothing</i> in Loudwire's 11 Best Prog Metal Albums of 2025, a Metal Hammer UK print feature with my band photo, Kerrang! Radio play and a Guitar World Editors' Pick</li>
+                  <li>Four Prog Report Awards 2025 nominations, including Breakthrough of the Year, plus Progspace Awards nominations</li>
+                </ul></div>
             </div>
             <blockquote class="quote"><p>“The Italian prog metal merchants questioning the universe.”</p><cite>Metal Hammer UK</cite></blockquote>
             </div></div>
@@ -261,9 +258,9 @@ async function copyMail() {
           <p>The latest of many digital marketing campaigns for independent bands.</p>
         </div>
         <ul class="fl-list">
-          <li><span class="fl-name">Margin Code</span><span class="fl-genre">Progressive metal · Milan</span></li>
-          <li><span class="fl-name">Omens Before Hysteria</span><span class="fl-genre">Deathcore · Milan</span></li>
-          <li><span class="fl-name">Furor Gallico</span><span class="fl-genre">Folk metal · Milan</span></li>
+          <li><span class="fl-name">Margin Code</span><span class="fl-genre">Progressive metal<span class="star" aria-hidden="true">✹</span>Italy</span><span class="fl-tags"><span class="pill">Album release</span><span class="pill">Full digital setup</span><span class="pill">Meta ads</span><span class="pill">YouTube ads</span></span></li>
+          <li><span class="fl-name">Omens Before Hysteria</span><span class="fl-genre">Deathcore<span class="star" aria-hidden="true">✹</span>Italy</span><span class="fl-tags"><span class="pill">Meta ads</span></span></li>
+          <li><span class="fl-name">Furor Gallico</span><span class="fl-genre">Folk metal<span class="star" aria-hidden="true">✹</span>Italy</span><span class="fl-tags"><span class="pill">Meta ads</span></span></li>
         </ul>
       </div>
     </div>
@@ -303,7 +300,7 @@ async function copyMail() {
       <div class="contact-grid">
         <div>
           <h2 id="contact-h" class="contact-h">Working on a release or a tour? <em>Let's talk.</em></h2>
-          <p class="based">Based in Milan, Italy · Available worldwide</p>
+          <p class="based">Based in Milan, Italy<span class="star" aria-hidden="true">✹</span>Available worldwide</p>
           <p class="contact-svc">I offer 1:1 consultations, Meta and YouTube ad campaigns, press releases, EPKs and websites. <RouterLink to="/services">See all services →</RouterLink></p>
           <div class="mail">
             <a ref="addr" class="addr" href="mailto:info@amaliacicala.com">info@amaliacicala.com</a>
