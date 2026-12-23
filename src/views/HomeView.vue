@@ -78,7 +78,7 @@ async function copyMail() {
   <section class="block" id="about" aria-labelledby="about-h">
     <div class="wrap">
       <div class="sec-head">
-        <div class="rail"><p class="label">What I do</p><figure class="rail-photo"><img src="/img/me/backstage-wide.jpg" alt="Amalia backstage with Benthos after a show" loading="lazy" width="900" height="600"></figure></div>
+        <div class="rail"><figure class="rail-photo"><img src="/img/me/backstage-wide.jpg" alt="Amalia backstage with Benthos after a show" loading="lazy" width="900" height="600"></figure></div>
         <div>
           <h2 id="about-h">One person across the whole release cycle</h2>
           <p class="intro">Management comes first: finding the opportunities, planning each release and pushing it with the label and PR. From there I cover the marketing, the tour and the merch, so everything tells the same story.</p>
@@ -96,10 +96,10 @@ async function copyMail() {
   <section class="block" id="roster" aria-labelledby="roster-h">
     <div class="wrap">
       <div class="sec-head">
-        <div class="rail"><p class="label">Artists</p><figure class="rail-photo"><img src="/img/me/benthos-unprocessed-wall.jpg" alt="Amalia in front of Benthos and Unprocessed posters on a festival wall" loading="lazy" width="640" height="1138"><figcaption>Benthos and Unprocessed, side by side</figcaption></figure></div>
+        <div class="rail"><figure class="rail-photo"><img src="/img/me/benthos-unprocessed-wall.jpg" alt="Amalia in front of Benthos and Unprocessed posters on a festival wall" loading="lazy" width="640" height="1138"><figcaption>Benthos and Unprocessed, side by side</figcaption></figure></div>
         <div>
           <h2 id="roster-h">Who I work with</h2>
-          <p class="intro">Benthos I manage on my own, covering management, marketing, booking and tour management. For the other artists I'm part of the <a class="agency" href="https://bands.management" target="_blank" rel="noopener"><b>Byrne &amp; Sprich Management</b></a> team, working with them day to day on releases, campaigns, touring and merch. With the team I also run Leprous' Patreon.</p>
+          <p class="intro">I'm an artist manager at <a class="agency" href="https://bands.management" target="_blank" rel="noopener"><b>Byrne &amp; Sprich Management</b></a>, working with international progressive and heavy artists. I manage Benthos on my own, and the rest of the roster together with my team, including Leprous' Patreon.</p>
           <div class="photo-row">
             <figure><img src="/img/me/voyager-euroblast.jpg" alt="Amalia backstage with Voyager at Euroblast" loading="lazy" width="900" height="600"><figcaption>Voyager, Euroblast</figcaption></figure>
             <figure><img src="/img/me/earthside-2.jpg" alt="Amalia backstage with Earthside" loading="lazy" width="900" height="600"><figcaption>Earthside</figcaption></figure>
@@ -107,14 +107,13 @@ async function copyMail() {
           </div>
         </div>
       </div>
-      <div class="legend" aria-hidden="true"><span class="pill lead">Manager</span><span>sole management</span><span class="pill co">Team</span><span>management team, B&amp;S</span><span class="pill sage">Patreon</span><span>supporter community, B&amp;S team</span></div>
       <ul class="roster">
         <li v-for="artist in artists" :key="artist.name">
-          <span class="name">{{ artist.name }}</span>
+          <div class="r-top"><span class="name">{{ artist.name }}</span><span class="cc">{{ artist.country }}</span></div>
           <span class="genre">{{ artist.genre }}</span>
-          <span class="cc">{{ artist.country }}</span>
-          <span class="role"><span :class="['pill', artist.roleClass]">{{ artist.role }}</span></span>
-          <span class="links">
+          <div class="r-bottom">
+            <span v-if="artist.role === 'Patreon'" class="pill sage">Patreon</span><span v-else></span>
+            <span class="links">
             <a
               v-for="link in artist.links"
               :key="link.kind"
@@ -130,6 +129,7 @@ async function copyMail() {
               <svg v-else viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" /></svg>
             </a>
           </span>
+          </div>
         </li>
       </ul>
       <div class="roster-photos-m">
@@ -138,7 +138,6 @@ async function copyMail() {
             <figure><img src="/img/me/earthside-2.jpg" alt="Amalia backstage with Earthside" loading="lazy" width="900" height="600"><figcaption>Earthside</figcaption></figure>
             <figure><img src="/img/me/unprocessed-festival.jpg" alt="Amalia with Unprocessed and the team at a festival" loading="lazy" width="900" height="600"><figcaption>Unprocessed</figcaption></figure>
           </div>
-        <figure class="rail-photo"><img src="/img/me/benthos-unprocessed-wall.jpg" alt="Amalia in front of Benthos and Unprocessed posters on a festival wall" loading="lazy" width="640" height="1138"><figcaption>Benthos and Unprocessed, side by side</figcaption></figure>
       </div>
     </div>
   </section>
@@ -146,7 +145,7 @@ async function copyMail() {
   <section class="block" id="cv" aria-labelledby="cv-h">
     <div class="wrap">
       <div class="sec-head">
-        <p class="label">Experience</p>
+        <div class="rail" aria-hidden="true"></div>
         <div>
           <h2 id="cv-h">Over ten years around bands</h2>
           <p class="intro">From volunteering at shows and festivals to a music business degree and full-time artist management.</p>
@@ -168,7 +167,7 @@ async function copyMail() {
   <section class="block" id="work" aria-labelledby="work-h">
     <div class="wrap">
       <div class="sec-head">
-        <p class="label">Work</p>
+        <div class="rail" aria-hidden="true"></div>
         <div>
           <h2 id="work-h">Examples of my work</h2>
           <p class="intro">Two projects chosen to show the range of the job: running a band end to end, and releasing an album without a label. Below them, a few of my most recent freelance clients.</p>
@@ -259,7 +258,7 @@ async function copyMail() {
       <div class="freelance" aria-labelledby="freelance-h">
         <div class="freelance-head">
           <h3 class="sub-sm" id="freelance-h">Recent freelance clients</h3>
-          <p>The latest of many: digital marketing campaigns for independent bands from the Milan scene.</p>
+          <p>The latest of many digital marketing campaigns for independent bands.</p>
         </div>
         <ul class="fl-list">
           <li><span class="fl-name">Margin Code</span><span class="fl-genre">Progressive metal · Milan</span></li>
@@ -273,7 +272,7 @@ async function copyMail() {
   <section class="block" id="services" aria-labelledby="services-h">
     <div class="wrap">
       <div class="sec-head">
-        <p class="label">Services</p>
+        <div class="rail" aria-hidden="true"></div>
         <div>
           <h2 id="services-h">Work with me</h2>
           <p class="intro">Consulting, ad campaigns and press materials for bands and artists, especially in metal and heavy music. In English and Italian, from Milan to anywhere.</p>
@@ -303,7 +302,6 @@ async function copyMail() {
     <div class="wrap">
       <div class="contact-grid">
         <div>
-          <p class="label">Contact</p>
           <h2 id="contact-h" class="contact-h">Working on a release or a tour? <em>Let's talk.</em></h2>
           <p class="based">Based in Milan, Italy · Available worldwide</p>
           <p class="contact-svc">I offer 1:1 consultations, Meta and YouTube ad campaigns, press releases, EPKs and websites. <RouterLink to="/services">See all services →</RouterLink></p>

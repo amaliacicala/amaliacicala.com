@@ -6,7 +6,7 @@ import { RouterLink } from 'vue-router';
   <section class="block cv-page" id="cv" aria-labelledby="cv-h">
     <div class="wrap">
       <div class="sec-head">
-        <p class="label">Experience</p>
+        <div class="rail" aria-hidden="true"></div>
         <div>
           <h1 id="cv-h" class="page-h">Experience</h1>
           <p class="intro">Artist manager and music marketer based in Milan. Ten years working with bands and artists, from volunteering at shows to managing international acts.</p>
@@ -117,7 +117,6 @@ import { RouterLink } from 'vue-router';
 
   <section class="contact" aria-labelledby="exp-contact-h">
     <div class="wrap">
-      <p class="label">Contact</p>
       <h2 id="exp-contact-h" class="contact-h">Want to work together? <em>Get in touch.</em></h2>
       <p class="contact-svc">See what I offer bands and artists. <RouterLink to="/services">See all services →</RouterLink></p>
       <div class="mail">

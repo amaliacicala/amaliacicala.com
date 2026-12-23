@@ -7,7 +7,7 @@ import { albums, albumLine } from '@/content/photos';
   <header class="block photos-head" aria-labelledby="photos-h">
     <div class="wrap">
       <div class="sec-head">
-        <p class="label">Photography</p>
+        <div class="rail" aria-hidden="true"></div>
         <div>
           <h1 id="photos-h" class="page-h">Concert photography</h1>
           <p class="intro">
