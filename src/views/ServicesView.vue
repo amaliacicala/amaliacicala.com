@@ -190,23 +190,20 @@ const freelance: Act[] = [{ name: 'Margin Code' }, { name: 'Omens Before Hysteri
       <div class="poster-wall">
         <div class="poster">
           <span class="tape l" aria-hidden="true"></span><span class="tape r" aria-hidden="true"></span>
-          <div class="poster-top"><span>Amalia Cicala</span><span>Milan · Worldwide</span></div>
           <p class="poster-title" aria-hidden="true">The line-up</p>
-          <p class="poster-sub">Management · Marketing · Touring</p>
           <ul v-for="(tier, t) in bill" :key="t" :class="['bill', `tier-${t + 1}`]">
             <li v-for="a in tier" :key="a.name">
               <span v-if="a.logo" class="logo" role="img" :aria-label="a.name" :style="{ '--logo': `url(${a.logo})`, '--s': a.scale || 1, aspectRatio: a.ratio }"></span>
               <template v-else>{{ a.name }}</template>
             </li>
           </ul>
-          <p class="poster-sub poster-fl">Freelance campaigns</p>
+          <p class="poster-fl">Freelance campaigns</p>
           <ul class="bill tier-fl">
             <li v-for="a in freelance" :key="a.name">
               <span v-if="a.logo" class="logo" role="img" :aria-label="a.name" :style="{ '--logo': `url(${a.logo})`, '--s': a.scale || 1, aspectRatio: a.ratio }"></span>
               <template v-else>{{ a.name }}</template>
             </li>
           </ul>
-          <div class="poster-foot"><span>2015 – now</span><span>Prog · Metal · Heavy</span></div>
         </div>
       </div>
     </div>
