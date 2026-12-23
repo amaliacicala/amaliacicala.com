@@ -159,7 +159,7 @@ section.block{border-top:1px solid var(--line);padding-block:clamp(56px,8vw,104p
 .case h3{font-size:clamp(1.5rem,3vw,2.2rem);margin-bottom:16px}
 .case .summary{font-size:1.1rem;max-width:var(--measure);margin-bottom:22px}
 .case-cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.case-cols h4{font-family:var(--display);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--coral-ink);margin:0 0 10px;font-weight:600}
+.case-cols h4{font-family:var(--display);font-size:1.05rem;letter-spacing:-.01em;color:var(--ink);margin:0 0 10px;font-weight:700}
 .case-cols ul{margin:0;padding-left:1.1em;color:var(--ink-soft);font-size:.97rem;display:grid;gap:6px}
 .case-cols li::marker{color:var(--coral)}
 .quote{margin-top:24px;padding:18px 22px;background:var(--moss-wash);border-radius:6px;max-width:var(--measure)}
@@ -362,7 +362,7 @@ section.cv-page{border-top:0;padding-top:clamp(48px,8vw,96px)}
 .timeline .org{font-size:.95rem;color:var(--ink-soft);margin-bottom:10px}
 .timeline p.d{font-size:.95rem}
 @media (max-width:520px){.timeline > li{grid-template-columns:1fr;gap:4px}}
-.kit h3{font-family:var(--display);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--coral-ink);margin:0 0 12px;font-weight:600}
+.kit h3{font-family:var(--display);font-size:1.05rem;letter-spacing:-.01em;color:var(--ink);margin:0 0 12px;font-weight:700}
 .kit-group{padding-block:0 22px;margin-bottom:22px;border-bottom:1px solid var(--line)}
 .kit-group:last-child{border-bottom:0}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -575,3 +575,7 @@ section.albums-block{padding-block:0 clamp(56px,8vw,104px);border-top:0}
   .case .summary{font-size:1rem;margin-bottom:16px}
   .case .tags .pill{font-size:.64rem;padding:4px 8px}
 }
+
+/* Not found page */
+.notfound{min-height:52vh;display:grid;align-content:center}
+.notfound .btns{margin-top:28px}
