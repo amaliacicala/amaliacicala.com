@@ -258,9 +258,9 @@ async function copyMail() {
           <p>The latest of many digital marketing campaigns for independent bands.</p>
         </div>
         <ul class="fl-list">
-          <li><span class="fl-name">Margin Code</span><span class="fl-genre">Progressive metal<span class="star" aria-hidden="true">✹</span>Milan</span><span class="fl-tags"><span class="pill">Album release</span><span class="pill">Full digital setup</span><span class="pill">Meta ads</span><span class="pill">YouTube ads</span></span></li>
-          <li><span class="fl-name">Omens Before Hysteria</span><span class="fl-genre">Deathcore<span class="star" aria-hidden="true">✹</span>Milan</span><span class="fl-tags"><span class="pill">Meta ads</span></span></li>
-          <li><span class="fl-name">Furor Gallico</span><span class="fl-genre">Folk metal<span class="star" aria-hidden="true">✹</span>Milan</span><span class="fl-tags"><span class="pill">Meta ads</span></span></li>
+          <li><span class="fl-name">Margin Code</span><span class="fl-genre">Progressive metal<span class="star" aria-hidden="true">✹</span>Italy</span><span class="fl-tags"><span class="pill">Album release</span><span class="pill">Full digital setup</span><span class="pill">Meta ads</span><span class="pill">YouTube ads</span></span></li>
+          <li><span class="fl-name">Omens Before Hysteria</span><span class="fl-genre">Deathcore<span class="star" aria-hidden="true">✹</span>Italy</span><span class="fl-tags"><span class="pill">Meta ads</span></span></li>
+          <li><span class="fl-name">Furor Gallico</span><span class="fl-genre">Folk metal<span class="star" aria-hidden="true">✹</span>Italy</span><span class="fl-tags"><span class="pill">Meta ads</span></span></li>
         </ul>
       </div>
     </div>
