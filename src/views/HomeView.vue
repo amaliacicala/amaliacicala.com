@@ -112,7 +112,7 @@ async function copyMail() {
           <div class="r-top"><span class="name">{{ artist.name }}</span><span class="cc">{{ artist.country }}</span></div>
           <span class="genre">{{ artist.genre }}</span>
           <div class="r-bottom">
-            <span v-if="artist.role === 'Patreon'" class="pill sage">Patreon</span><span v-else></span>
+            <span v-if="artist.role === 'Patreon'" class="pill sage">Patreon</span><span v-else class="pill co"><span class="full">Management</span><span class="short" aria-hidden="true">Mgmt</span></span>
             <span class="links">
             <a
               v-for="link in artist.links"

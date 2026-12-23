@@ -114,12 +114,13 @@ section.block{border-top:1px solid var(--line);padding-block:clamp(56px,8vw,104p
 .pill.co{border-color:var(--coral);color:var(--coral-ink)}
 .pill.lead{background:var(--coral);border-color:var(--coral);color:#1D1C1A}
 .roster .links{display:flex;gap:6px}
+.roster .pill .short{display:none}
 .icon-link{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--ink-soft);transition:color .2s,border-color .2s,background .2s}
 .icon-link svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
 .icon-link svg .fill{fill:currentColor;stroke:none}
 .icon-link:hover,.icon-link:focus-visible{color:#1D1C1A;background:var(--coral);border-color:var(--coral)}
 @media (max-width:900px){.roster{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:520px){.roster{gap:8px}.roster li{padding:14px 12px 12px}.roster .name{font-size:1.05rem}.roster .genre{font-size:.78rem}.roster .r-top{flex-wrap:wrap;row-gap:2px}.roster .pill{font-size:.62rem;padding:4px 8px}.icon-link{width:28px;height:28px}}
+@media (max-width:520px){.roster{gap:8px}.roster li{padding:14px 12px 12px}.roster .name{font-size:1.05rem}.roster .genre{font-size:.78rem}.roster .r-top{flex-wrap:wrap;row-gap:2px}.roster .pill{font-size:.62rem;padding:4px 8px}.roster .pill .full{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.roster .pill .short{display:inline}.icon-link{width:28px;height:28px}}
 .agency{color:var(--ink);text-decoration:underline;text-decoration-color:var(--coral);text-underline-offset:3px}
 .agency:hover{color:var(--coral-ink)}
 
