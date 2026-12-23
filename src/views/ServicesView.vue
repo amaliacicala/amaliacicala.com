@@ -149,7 +149,7 @@ const bill: Act[][] = [
     { name: 'Haken', logo: '/img/band-logos/haken.png', ratio: 5.29, scale: 0.78 },
     { name: 'Unprocessed' }
   ],
-  [{ name: 'Einar Solberg', logo: '/img/band-logos/einar-solberg.png', ratio: 2.87, scale: 1.6 }, { name: 'Earthside' }, { name: 'Caligula\'s Horse' }],
+  [{ name: 'Einar Solberg', logo: '/img/band-logos/einar-solberg.png', ratio: 2.87, scale: 1.6 }, { name: 'Earthside', logo: '/img/band-logos/earthside.png', ratio: 17.5, scale: 0.62 }, { name: 'Caligula\'s Horse', logo: '/img/band-logos/caligulas-horse.png', ratio: 3.45, scale: 1.45 }],
   [{ name: 'Textures' }, { name: 'Voyager' }, { name: 'Leprous' }]
 ];
 const freelance: Act[] = [{ name: 'Margin Code' }, { name: 'Omens Before Hysteria' }, { name: 'Furor Gallico' }];
