@@ -11,7 +11,7 @@ const socials = [
 <template>
   <footer>
     <div class="wrap">
-      <span class="legal">© {{ year }} Amalia Cicala, Milan, Italy. <span class="nowrap">P.IVA 13915370962</span></span>
+      <span class="legal">Amalia Cicala © {{ year }}<span class="star" aria-hidden="true">✹</span>Milan, Italy<span class="star" aria-hidden="true">✹</span><span class="nowrap">P.IVA 13915370962</span></span>
       <ul class="socials" aria-label="Social profiles">
         <li v-for="s in socials" :key="s.label">
           <a :href="s.href" target="_blank" rel="noopener me">{{ s.label }}</a>

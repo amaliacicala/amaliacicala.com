@@ -16,17 +16,17 @@ import { RouterLink } from 'vue-router';
         <ol class="timeline" reversed>
           <li><span class="when">2025 – now</span><div>
             <h3>Artist Manager</h3>
-            <p class="org">Byrne &amp; Sprich Management, Worthing (UK), full-time and hybrid</p>
+            <p class="org">Byrne &amp; Sprich Management<span class="star" aria-hidden="true">✹</span>Worthing, UK<span class="star" aria-hidden="true">✹</span>Full-time, hybrid</p>
             <p class="d">Sole manager of Benthos, now as part of the agency, covering management, marketing, booking and tour management. Part of the management team for Haken, Earthside, Einar Solberg, Caligula's Horse, Textures, Voyager and Unprocessed, working on releases, campaigns, touring and merch. Runs the Leprous Patreon with the team: content plan and schedule, Q&amp;As, reworking the membership tiers, optimising the page and supporting the community.</p>
           </div></li>
           <li><span class="when">2022 – 2025</span><div>
             <h3>Artist Manager</h3>
-            <p class="org">Independent, Milan</p>
+            <p class="org">Independent<span class="star" aria-hidden="true">✹</span>Milan</p>
             <p class="d">Started managing Benthos on my own in 2022, covering management, marketing, booking and tour management, before joining Byrne &amp; Sprich Management.</p>
           </div></li>
           <li><span class="when">2020 – now</span><div>
             <h3>Music Marketing &amp; Digital Management</h3>
-            <p class="org">Freelance, remote</p>
+            <p class="org">Freelance<span class="star" aria-hidden="true">✹</span>Remote</p>
             <p class="d">Services for independent artists alongside agency work:</p>
             <ul class="d-list">
               <li>Social media campaigns for visibility, streams and tour promotion</li>
@@ -37,7 +37,7 @@ import { RouterLink } from 'vue-router';
           </div></li>
           <li><span class="when">2023 – now</span><div>
             <h3>Concert Photographer</h3>
-            <p class="org">Freelance, Milan and worldwide</p>
+            <p class="org">Freelance<span class="star" aria-hidden="true">✹</span>Milan &amp; worldwide</p>
             <p class="d">Live photography for bands and venues.</p>
           </div></li>
         </ol>

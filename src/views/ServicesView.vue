@@ -270,7 +270,7 @@ const smallPrint = ['Heartache', 'Me and the Owls', '& more'];
   <section class="contact" aria-labelledby="svc-contact-h">
     <div class="wrap">
       <h2 id="svc-contact-h" class="contact-h">Questions about a service? <em>Ask me first.</em></h2>
-      <p class="based">Based in Milan, working worldwide in English and Italian</p>
+      <p class="based">Based in Milan<span class="star" aria-hidden="true">✹</span>Working worldwide in English and Italian</p>
       <div class="mail">
         <a ref="addr" class="addr" :href="mail('Question')">{{ EMAIL }}</a>
         <button class="copy" type="button" @click="copyMail">{{ copyLabel }}</button>
