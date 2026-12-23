@@ -202,13 +202,11 @@ async function copyMail() {
                 <li>Plan merch stock from past sell-through by show type</li>
               </ul></div>
               <div><h4>Results</h4><ul>
-                <li><i>From Nothing</i> listed in Loudwire's 11 Best Prog Metal Albums of 2025</li>
-                <li>Metal Hammer UK print feature, with my band photo; “As A Cordyceps” shortlisted for its Best Metal Songs of 2025</li>
-                <li>Four Prog Report Awards 2025 nominations, including Breakthrough of the Year, plus Progspace Awards nominations</li>
-                <li>Kerrang! Radio play and a Guitar World Editors' Pick</li>
-                <li>Festivals including Euroblast, Midsummer Prog, RADAR and ArcTanGent</li>
-                <li>Support slots with Between The Buried And Me, Protest The Hero, Stick To Your Guns and Haken</li>
-              </ul></div>
+                  <li>Booked the band's whole summer 2026 run: their UK debut, headline shows in London, Nottingham, Bologna, Zwolle and Cologne, festivals including Midsummer Prog, RADAR, ArcTanGent and Free &amp; Easy, and support slots with Protest The Hero and Stick To Your Guns</li>
+                  <li>Support tours with Between The Buried And Me and Haken across Germany, Austria, Switzerland, France and Italy</li>
+                  <li><i>From Nothing</i> in Loudwire's 11 Best Prog Metal Albums of 2025, a Metal Hammer UK print feature with my band photo, Kerrang! Radio play and a Guitar World Editors' Pick</li>
+                  <li>Four Prog Report Awards 2025 nominations, including Breakthrough of the Year, plus Progspace Awards nominations</li>
+                </ul></div>
             </div>
             <blockquote class="quote"><p>“The Italian prog metal merchants questioning the universe.”</p><cite>Metal Hammer UK</cite></blockquote>
             </div></div>
